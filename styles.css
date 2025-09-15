@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.grid {
+    --size: 16;
+
+    display: flex;
+    flex-wrap: wrap;
+    width: min(90min, 600px);
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+.cell {
+    flex: 0 0 calc(100% / var(--size));
+    aspect-ratio: 1/1;
+    box-sizing: border-box;
+    border: 1px solid #eee;
+    background: #fafafa;
+}
+
+.cell.painted {
+    background-color: pink;
+}
+
+.resetBttn {
+    padding: 5px;
+    margin: auto;
+    margin-bottom: 5px;
+    border: none;
+    background-color: lightblue;
+    
+}
